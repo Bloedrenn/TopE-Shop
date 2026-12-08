@@ -3,10 +3,17 @@
 
 ## Чтобы запустить проект бла бла
 
-```python
-print("Hello")
+### Создайте окружение
+```bash
+python -m venv .venv
 ```
 
+### Активируйте его
 ```bash
-run server
+source .venv/Scripts/activate
+```
+
+### Установите зависимости
+```bash
+pip install -r requirements.txt
 ```
