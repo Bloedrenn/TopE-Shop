@@ -1,5 +1,7 @@
+from important_data import *
+
 def change_password():
   pass
 
 
-change_password(current=213321312, token="ewqewqeq321312", new_password=1234)
+change_password(current=i_password, token=i_token, new_password=i_new_password)
